@@ -1,4 +1,12 @@
 name: "main"
+instances {
+  id: "player"
+  prototype: "/main/player/player.go"
+  position {
+    x: 643.1981
+    y: 364.72552
+  }
+}
 scale_along_z: 0
 embedded_instances {
   id: "go"

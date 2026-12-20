@@ -1,0 +1,101 @@
+animations {
+  id: "walk_down"
+  images {
+    image: "/main/player/animacao/andando para baixo/walk_down_1.png"
+  }
+  images {
+    image: "/main/player/animacao/andando para baixo/walk_down_2.png"
+  }
+  images {
+    image: "/main/player/animacao/andando para baixo/walk_down_3.png"
+  }
+  images {
+    image: "/main/player/animacao/andando para baixo/walk_down_4.png"
+  }
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 8
+}
+animations {
+  id: "walk_up"
+  images {
+    image: "/main/player/animacao/andando para cima/walk_up_1.png"
+  }
+  images {
+    image: "/main/player/animacao/andando para cima/walk_up_2.png"
+  }
+  images {
+    image: "/main/player/animacao/andando para cima/walk_up_3.png"
+  }
+  images {
+    image: "/main/player/animacao/andando para cima/walk_up_4.png"
+  }
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 8
+}
+animations {
+  id: "walk_left"
+  images {
+    image: "/main/player/animacao/andando para esquerda/walk_left_1.png"
+  }
+  images {
+    image: "/main/player/animacao/andando para esquerda/walk_left_2.png"
+  }
+  images {
+    image: "/main/player/animacao/andando para esquerda/walk_left_3.png"
+  }
+  images {
+    image: "/main/player/animacao/andando para esquerda/walk_left_4.png"
+  }
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 8
+}
+animations {
+  id: "walk_right"
+  images {
+    image: "/main/player/animacao/andando para direita/walk_right_1.png"
+  }
+  images {
+    image: "/main/player/animacao/andando para direita/walk_right_2.png"
+  }
+  images {
+    image: "/main/player/animacao/andando para direita/walk_right_3.png"
+  }
+  images {
+    image: "/main/player/animacao/andando para direita/walk_right_4.png"
+  }
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 8
+}
+animations {
+  id: "idle_down"
+  images {
+    image: "/main/player/animacao/idle_down.png"
+  }
+  playback: PLAYBACK_NONE
+  fps: 8
+}
+animations {
+  id: "idle_up"
+  images {
+    image: "/main/player/animacao/idle_up.png"
+  }
+  playback: PLAYBACK_NONE
+  fps: 8
+}
+animations {
+  id: "idle_left"
+  images {
+    image: "/main/player/animacao/idle_left.png"
+  }
+  playback: PLAYBACK_NONE
+  fps: 8
+}
+animations {
+  id: "idle_right"
+  images {
+    image: "/main/player/animacao/idle_right.png"
+  }
+  playback: PLAYBACK_NONE
+  fps: 8
+}
+extrude_borders: 2
