@@ -1,12 +1,7 @@
 images {
-  image: "/assets/images/background.png"
-}
-images {
-  image: "/assets/images/logo.png"
+  image: "/assets/images/sala.jpg"
 }
 images {
   image: "/builtins/graphics/particle_blob.png"
 }
-margin: 0
 extrude_borders: 2
-inner_padding: 0
